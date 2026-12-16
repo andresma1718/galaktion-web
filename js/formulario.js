@@ -31,7 +31,7 @@
     aviso.textContent = '';
     if (!form.checkValidity()) {
       form.reportValidity();
-      if (!form.autorizacion.checked) aviso.textContent = 'Para enviar la solicitud debe autorizar el tratamiento de sus datos.';
+      if (!form.autorizacion.checked) aviso.textContent = 'Para enviar la solicitud debes autorizar el tratamiento de tus datos.';
       return;
     }
     if (texto('_honey')) return; // robot
@@ -64,13 +64,13 @@
       const j = await r.json().catch(() => ({}));
       if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'error');
       form.reset();
-      aviso.textContent = 'Recibimos su solicitud. Le responderemos en menos de un día hábil.';
+      aviso.textContent = 'Recibimos tu solicitud. Te responderemos en menos de un día hábil.';
     } catch (err) {
       // Respaldo: abrir el correo con la solicitud ya escrita
       const cuerpo = Object.keys(datos).filter((k) => k[0] !== '_').map((k) => k + ': ' + datos[k]).join('\n');
       const correo = (CFG.contacto && CFG.contacto.correo) || destino;
       window.location.href = 'mailto:' + correo + '?subject=' + encodeURIComponent(datos._subject) + '&body=' + encodeURIComponent(cuerpo);
-      aviso.textContent = 'No pudimos enviar en línea. Abrimos su correo con la solicitud lista; si no se abre, escríbanos a ' + correo + '.';
+      aviso.textContent = 'No pudimos enviar en línea. Abrimos tu correo con la solicitud lista; si no se abre, escríbenos a ' + correo + '.';
     } finally {
       boton.disabled = false;
       boton.innerHTML = textoBoton;

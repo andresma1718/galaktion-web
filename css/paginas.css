@@ -797,3 +797,75 @@ a.tarjeta:focus-visible { outline: 1px solid var(--plata-brillante); outline-off
 @media (max-width: 640px) {
   .nicho-video__marco { aspect-ratio: 9 / 16; max-height: 82vh; margin-inline: auto; }
 }
+
+/* =========================================================================
+   ENFOQUE WEBS PREMIUM — portada visible desde el primer segundo
+   ========================================================================= */
+.hero { perspective: 1200px; }
+.hero__g { height: clamp(84px, 15svh, 160px); }
+.hero__texto { margin-top: clamp(18px, 3svh, 40px); gap: clamp(0.65rem, 1.7svh, 1.1rem); }
+.hero__kicker {
+  display: flex; align-items: center; gap: 0.7rem;
+  font-size: 0.68rem; font-weight: 600; letter-spacing: 0.34em; text-transform: uppercase;
+  color: var(--plata);
+}
+.hero__kicker::before {
+  content: ""; flex: none;
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--naranja);
+  box-shadow: 0 0 12px 2px rgba(255, 77, 26, 0.65);
+}
+.hero__titular { max-width: 24em; line-height: 1.26; font-size: min(var(--titular-hero), max(1.55rem, 6.2svh)); }
+.hero__acento { display: inline-block; position: relative; }
+.hero__acento::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -0.14em;
+  height: 2px;
+  background: linear-gradient(90deg, var(--naranja), rgba(255, 77, 26, 0));
+}
+.hero__subtitulo { max-width: 46ch; }
+@media (max-width: 479px) {
+  .hero__kicker { font-size: 0.6rem; letter-spacing: 0.24em; }
+}
+@media (max-height: 700px) { .indicador-scroll { display: none; } }
+
+.manifiesto .manifiesto__frase { margin-bottom: clamp(40px, 6vw, 72px); font-size: clamp(1.15rem, 0.7rem + 2.2vw, 2.4rem); }
+
+/* =========================================================================
+   INICIO — FRANJA: una sola línea entre la portada y el contenido
+   ========================================================================= */
+.franja {
+  position: relative; z-index: 2;
+  height: clamp(76px, 9vw, 120px);
+  display: flex; align-items: center; justify-content: center;
+  padding: 0 var(--margen);
+  text-align: center;
+}
+.franja__frase {
+  font-family: var(--fuente-titular);
+  font-size: clamp(0.72rem, 3.5vw, 1.55rem);
+  color: #fff;
+  white-space: nowrap;
+}
+.franja__marca { position: relative; display: inline-block; }
+.franja__marca::after {
+  content: "";
+  position: absolute; left: 0; right: 0; bottom: -0.12em;
+  height: 2px;
+  background: #ff4d1a;
+  transform-origin: left;
+  transition: transform 0.5s var(--ease-salida);
+}
+.franja--escribe .franja__marca::after { transform: scaleX(0); }
+.franja--escribe .franja__marca.esta-escrita::after { transform: scaleX(1); }
+.franja--escribe .franja__letra { opacity: 0; }
+.franja--escribe .franja__letra.es-visible { opacity: 1; }
+.franja__cursor { display: inline-block; position: relative; width: 0; height: 1em; vertical-align: -0.12em; }
+.franja__cursor::after {
+  content: "";
+  position: absolute; left: 0.1em; top: 0;
+  width: 1px; height: 100%;
+  background: #fff;
+  animation: parpadeo 1s steps(1) infinite;
+}
+@keyframes parpadeo { 50% { opacity: 0; } }

@@ -69,26 +69,27 @@ window.GALAKTION = {
      TEXTOS CLAVE — INICIO
      ----------------------------------------------------------------------- */
   inicio: {
-    heroTitular: 'Desarrollo de software y\u00A0automatización con IA para\u00A0empresas.',
-    heroSubtitulo: 'Desarrollamos software a medida, automatizaciones con IA y plataformas web corporativas. Con alcance definido por escrito, código propiedad del cliente, soporte después del lanzamiento y estrategia digital para hacer crecer su empresa.',
-    ctaTitular: '¿Tiene un proyecto en mente?',
-    ctaTexto: 'Cuéntenos el contexto. Le respondemos en menos de un día hábil con los siguientes pasos.',
+    heroTitular: 'Webs premium a medida que',
+    heroDestacado: 'venden por ti',   // la parte del título con la línea naranja
+    heroSubtitulo: 'Diseño 3D, animación y automatización en un solo sitio, hecho a la medida de tu negocio.',
+    ctaTitular: '¿Listo para una web que venda?',
+    ctaTexto: 'Cuéntanos sobre tu negocio. Te respondemos en menos de un día hábil con los siguientes pasos.',
   },
 
   /* -----------------------------------------------------------------------
      NOSOTROS
      ----------------------------------------------------------------------- */
   nosotros: {
-    historia1: 'Galaktion AI es una firma de tecnología con sede en Medellín. Diseñamos y construimos software a medida, automatizaciones con inteligencia artificial y plataformas web para empresas.',
-    historia2: 'Trabajamos con pocos proyectos a la vez para que cada uno tenga dirección técnica directa, desde el diagnóstico hasta el soporte.',
-    historia3: 'Nuestro criterio es simple: construir solo lo que resuelve un problema real del negocio, documentarlo bien y entregarlo bajo control del cliente.',
-    fraseFinal: 'La buena tecnología es la que su empresa puede usar, entender y hacer crecer.',
+    historia1: 'Galaktion AI es una firma de tecnología con sede en Medellín. Diseñamos y construimos webs premium a medida: sitios que se ven, se sienten y venden mejor que una web tradicional.',
+    historia2: 'Las conectamos con agendamiento, pagos, WhatsApp e inteligencia artificial, y cuando el negocio lo pide desarrollamos el software que hay detrás.',
+    historia3: 'Trabajamos con pocos proyectos a la vez para que cada uno tenga dirección técnica directa, desde el diagnóstico hasta el soporte.',
+    fraseFinal: 'Tu negocio merece una web que se recuerde.',
   },
 
   /* -----------------------------------------------------------------------
      CONTACTO (página)
      ----------------------------------------------------------------------- */
   paginaContacto: {
-    intro: 'Cuéntenos sobre su empresa y el proyecto. Le respondemos en menos de un día hábil para agendar la llamada.',
+    intro: 'Cuéntanos sobre tu negocio y lo que quieres lograr. Te respondemos en menos de un día hábil para agendar la llamada.',
   },
 };

@@ -12,7 +12,7 @@ Todo está en **`js/config.js`**:
 | Correo e Instagram | `contacto.correo`, `contacto.instagram` (sin @) |
 | A qué correo llegan las solicitudes del formulario | `formulario.destino` |
 | NIT o RUT (vacío = no se muestra) | `empresa.rut` |
-| Titular y subtítulo del inicio, llamado final | `inicio` |
+| Titular (y su parte destacada), subtítulo y llamado final del inicio | `inicio` |
 | Historia y frase final de Nosotros | `nosotros` |
 
 Guarda el archivo y recarga la página.
