@@ -1,6 +1,6 @@
 /* =========================================================================
    GALAKTION — VARIABLES DE DISEÑO
-   Paleta monocromática (7 tonos) más el acento naranja de marca, tipografías y medidas.
+   Paleta monocromática (solo estos 7 colores), tipografías y medidas.
    ========================================================================= */
 
 :root {
@@ -12,8 +12,6 @@
   --plata: #c0c0c0;            /* acentos, íconos, detalles */
   --plata-brillante: #e8e8e8;  /* titulares y destellos */
   --blanco: #ffffff;           /* solo para lo más importante */
-
-  --naranja: #ff4d1a;          /* acento de marca: solo detalles pequeños */
 
   /* ---- Metal (degradados de acero cepillado) ---- */
   --metal: linear-gradient(135deg, #f5f5f5 0%, #c0c0c0 22%, #8a8a8a 40%, #e8e8e8 55%, #f5f5f5 64%, #a5a5a5 80%, #8a8a8a 92%, #c0c0c0 100%);
